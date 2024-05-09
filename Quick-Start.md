@@ -10,7 +10,7 @@ These instructions will provide a quick start to using cmangos-in-docker..
 
 Use this docker-compose.yml file as an example, this can also be found in the repository.
 
-`services:
+```services:
   mariadb:
     image: mariadb:11.2.3
     restart: unless-stopped
@@ -65,6 +65,8 @@ volumes:
   mariadb_data:
     name: mariadb_data
   cmangos_data:
-    name: cmangos_data`
+    name: cmangos_data
+
+```
 
 
