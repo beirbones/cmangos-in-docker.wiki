@@ -10,6 +10,8 @@ These instructions will provide a quick start to using cmangos-in-docker..
 
 Use this docker-compose.yml file as an example, this can also be found in the repository.
 
+The below compose file will create a The Burning Crusader CMaNGOS server, if you wish to change this or use a different expansion please go to the customisation page here.
+
 ```services:
   mariadb:
     image: mariadb:11.2.3
@@ -68,5 +70,14 @@ volumes:
     name: cmangos_data
 
 ```
+
+## Changes required to the docker-compose.yml file
+
+`MARIADB_ROOT_PASSWORD` : This should be changed within both services to include a secure password that does not contain special characters, pass phrases such as Secret-Password-Mine are good examples.
+
+`<PATH_TO_YOUR_CLIENT_DATA>` under `volumes:` should be changed to your local path on your device to the WoW Client data files, ensure that the files have a folder called Data within them that includes your .mpq files etc.
+The folders should look similar to below
+
+![image](https://github.com/beirbones/cmangos-in-docker/assets/65337104/87f9c58b-5957-43d1-b05a-f8bd7f450f4d)
 
 
