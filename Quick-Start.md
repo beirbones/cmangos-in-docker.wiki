@@ -2,7 +2,7 @@ Welcome to the cmangos-in-docker wiki!
 
 These instructions will provide a quick start to using cmangos-in-docker..
 
-# ## Pre-requisites:
+# Pre-requisites:
 
 * This guide assumes you have docker and docker compose installed on your machine and assumes you know the basics of how to edit a compose file.
 
