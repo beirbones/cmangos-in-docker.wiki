@@ -90,4 +90,25 @@ The folders should look similar to below
 ![image](https://github.com/beirbones/cmangos-in-docker/assets/65337104/87f9c58b-5957-43d1-b05a-f8bd7f450f4d)
 
 
+Once the server has been started using your docker-compose file using `docker compose up -d` you can keep an eye on it's progress by using `docker logs cmangos-in-docker`.
 
+The first time setup of the server can take anywhere from 45 minutes to over an hour depending on your hardware (Extracting and making the maps etc from the WoW client data is the most time consuming part).
+
+Once the server has completed it will stop the server, and provide logs similar to below.
+![image](https://github.com/beirbones/cmangos-in-docker/assets/65337104/4603332d-7c98-476f-8dec-4c5b3858e82d)
+
+At this point you can now run `docker compose up -d` again and it will start the server, for the first time starting of a server this can take some time before it's ready to connect to especially when using playerbots as it will create them during the first time start.
+
+![image](https://github.com/beirbones/cmangos-in-docker/assets/65337104/89e077d6-bc3c-40d1-889f-5528e35dd562)
+
+## How do I access and look at logs for mangosd and realmd?
+
+You can use `docker attach cmangos-in-docker` this will bring you into the terminal for the mangos user inside the container, cmangos-in-docker uses screen to start mangosd and realmd in seperate processes.
+
+To access mangosd you can enter `screen -r mangosd`.
+To access realmd you can enter `screen -r realmd`.
+
+You can now view logs for realmd and mangosd as well as enter in commands to mangosd as per the cmangos documentation.
+
+To exit a screen without closing it, press `Ctrl`, `A` and `D` at the same time on your keyboard.
+To exit the docker terminal without stopping the server, press `Ctrl` and `P` followed by `Ctrl` and `Q`.
