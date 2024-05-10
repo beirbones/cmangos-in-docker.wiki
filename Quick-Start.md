@@ -43,6 +43,8 @@ The below compose file will create a The Burning Crusader CMaNGOS server, if you
     tty: true
     environment:
       MARIADB_ROOT_PASSWORD: SecretPassword # IMPORTANT should be set the same as the MARIADB_ROOT_PASSWORD environment variable for the mariadb service
+      MARIADB_MANGOS_USER_PASSWORD: MangosSecretPassword
+      IP_ADDRESS: 192.168.1.100 # IP Address of your docker host or your WAN address if you want to expose this server
     volumes:
       - <PATH_TO_YOUR_CLIENT_DATA>:/home/mangos/Client-Data
       - cmangos_data:/home/mangos
