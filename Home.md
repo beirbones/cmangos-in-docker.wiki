@@ -113,4 +113,4 @@ You can now view logs for realmd and mangosd as well as enter in commands to man
 * To exit a screen without closing it, press `Ctrl`, `A` and `D` at the same time on your keyboard.
 * To exit the docker terminal without stopping the container, press `Ctrl` and `P` followed by `Ctrl` and `Q`.
 
-If you accidentally close down the realm or mangosd processes or stop the container it can easily be started again using `docker compose up -d`
+**If you accidentally close down the realm or mangosd processes or stop the container it can easily be started again using `docker compose up -d`**
