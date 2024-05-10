@@ -77,8 +77,11 @@ volumes:
 
 `MARIADB_ROOT_PASSWORD` : This should be changed within both services to include a secure password that does not contain special characters, pass phrases such as Secret-Password-Mine are good examples.
 
+`IP_ADDRESS` should be changed to the IP address of the host running the docker container e.g. 192.168.1.98 etc
+
 `<PATH_TO_YOUR_CLIENT_DATA>` under `volumes:` should be changed to the local path on your device of the WoW Client data files, ensure that the files have a folder called Data within them that includes your .mpq files etc.
 The folders should look similar to below
+
 
 ![image](https://github.com/beirbones/cmangos-in-docker/assets/65337104/87f9c58b-5957-43d1-b05a-f8bd7f450f4d)
 
