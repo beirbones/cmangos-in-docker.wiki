@@ -38,13 +38,13 @@ The below compose file will create a The Burning Crusader CMaNGOS server, if you
 
   cmangos-in-docker:
     image: cmangos-in-docker:latest
-    container_name: cmangos-tbc-in-docker
+    container_name: cmangos-in-docker
     stdin_open: true
     tty: true
     environment:
       MARIADB_ROOT_PASSWORD: SecretPassword # IMPORTANT should be set the same as the MARIADB_ROOT_PASSWORD environment variable for the mariadb service
       MARIADB_MANGOS_USER_PASSWORD: MangosSecretPassword
-      IP_ADDRESS: 192.168.1.100 # IP Address of your docker host or your WAN address if you want to expose this server
+      IP_ADDRESS: <IP_ADDRESS> # IP Address of your docker host or your WAN address if you want to expose this server
     volumes:
       - <PATH_TO_YOUR_CLIENT_DATA>:/home/mangos/Client-Data
       - cmangos_data:/home/mangos
@@ -75,9 +75,11 @@ volumes:
 
 ## Changes required to the docker-compose.yml file
 
-`MARIADB_ROOT_PASSWORD` : This should be changed within both services to include a secure password that does not contain special characters, pass phrases such as Secret-Password-Mine are good examples.
+`MARIADB_ROOT_PASSWORD` : This should be changed within both services (mariadb and cmangos-in-docker) to include a secure password that does not contain special characters, pass phrases such as Secret-Password-Mine are good examples.
 
-`IP_ADDRESS` should be changed to the IP address of the host running the docker container e.g. 192.168.1.98 etc
+MARIADB_MANGOS_USER_PASSWORD: : This should be changes to something secure, this is the password for the "mangos" user created within mariadb by the cmangos-in-docker container during first setup so that root isn't used going forward.
+
+`IP_ADDRESS` should be changed to the IP address of the host running the docker container e.g. 192.168.1.98 etc.
 
 `<PATH_TO_YOUR_CLIENT_DATA>` under `volumes:` should be changed to the local path on your device of the WoW Client data files, ensure that the files have a folder called Data within them that includes your .mpq files etc.
 The folders should look similar to below
