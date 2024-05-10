@@ -95,7 +95,7 @@ Once the server has been started using your docker-compose file using `docker co
 The first time setup of the server can take anywhere from 45 minutes to over an hour depending on your hardware (Extracting and making the maps etc from the WoW client data is the most time consuming part).
 
 Once the server has completed it will stop the server, and provide logs similar to below.
-![image](https://github.com/beirbones/cmangos-in-docker/assets/65337104/4603332d-7c98-476f-8dec-4c5b3858e82d)
+![image](https://github.com/beirbones/cmangos-in-docker/assets/65337104/b9d0420f-28d2-4750-b679-a904044285aa)
 
 At this point you can now run `docker compose up -d` again and it will start the server, for the first time starting of a server this can take some time before it's ready to connect to especially when using playerbots as it will create them during the first time start.
 
